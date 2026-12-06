@@ -54,6 +54,6 @@ Supported requested formats are chat, table, Markdown, JSON, CSV, PDF, DOCX, and
 
 ## Validation status
 
-Preparation checks cover static package structure, local Markdown links, privacy-marker scanning, parsing of the synthetic JSON example, rubric arithmetic examples, YAML metadata, and the bundled Codex skill-creator quick validator. These checks do not prove host skill discovery, live research quality, runtime security, document export, or behavior across hosts. No candidate installation/execution or end-to-end host test is claimed. Repository publishing, catalog indexing, and license selection remain pending.
+Preparation checks cover static package structure, local Markdown links, privacy-marker scanning, parsing of the synthetic JSON example, rubric arithmetic examples, YAML metadata, and the bundled Codex skill-creator quick validator. These checks do not prove host skill discovery, live research quality, runtime security, document export, or behavior across hosts. No candidate installation/execution or end-to-end host test is claimed. Published at [Uexpert-ru/skill-scout](https://github.com/Uexpert-ru/skill-scout) under the [MIT License](LICENSE). Catalog indexing is not yet confirmed.
 
 The synthetic JSON fragment documents output structure and interval arithmetic; it is not research evidence or a recommendation. No private plans, chats, reports, exports, or evaluation fixtures are bundled.
