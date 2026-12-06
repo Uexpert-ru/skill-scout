@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Scout"
+  short_description: "Find skills; compare task fit and reliability"
+  default_prompt: "Use $skill-scout for my task: first propose search settings and ask whether to start with them or change them, then wait for my answer."
