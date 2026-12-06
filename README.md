@@ -1,6 +1,6 @@
 # Skill Scout
 
-**Version 1.2.0 — public edition. Prepared for review; not published.**
+**Version 1.2.0 — public edition. Published under the [MIT License](LICENSE).**
 
 A manual instructions skill for Codex that finds existing agent skills and ready-made solutions, reviews primary sources without executing candidates, and separates **task fit** from **reliability**.
 
@@ -15,11 +15,11 @@ It checks built-in/installed capabilities first, attempts skills.sh and SkillsMP
 
 No executable scripts, background services, API credentials, or bundled third-party code are included. The host agent performs research using its available tools. This is not a CLI, autonomous crawler, parameter parser, or document converter.
 
-## Installation after publication
+## Installation
 
-**License pending before publication.** No license grant is specified in this review package; the owner must select a license before public distribution. A repository URL will be added only after publication. No public owner/repository is assumed here.
+The public source is [Uexpert-ru/skill-scout](https://github.com/Uexpert-ru/skill-scout). This package is released under the [MIT License](LICENSE).
 
-Once an authorized source URL is available, use your Codex environment's supported skill installer with **the actual published repository URL and skill path**, or manually copy this package's `skill-scout` folder into your environment's supported skills directory. Preserve its relative layout and follow the current host documentation. Do not overwrite another installed version without reviewing the difference. This package does not include an installer or require running any candidate code.
+Use your Codex environment's supported skill installer with **the published repository URL above and the skill path**, or manually copy this package's `skill-scout` folder into your environment's supported skills directory. Preserve its relative layout and follow the current host documentation. Do not overwrite another installed version without reviewing the difference. This package does not include an installer or require running any candidate code.
 
 ## Usage
 
